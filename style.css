@@ -183,3 +183,85 @@ h1 { font-size: clamp(42px,5.6vw,70px); max-width: 700px; margin: 0 0 25px; }
     grid-template-columns: 1fr;
   }
 }
+
+/* Additional Certificates & Training */
+
+.cert-strip {
+  margin-top: 30px;
+  padding: 28px;
+  background: #f5f8fa;
+  border: 1px solid #e3eaf0;
+  border-radius: 16px;
+}
+
+.cert-heading {
+  margin-bottom: 20px;
+}
+
+.cert-heading .eyebrow {
+  margin-bottom: 7px;
+}
+
+.cert-heading h3 {
+  margin: 0;
+  color: var(--navy);
+  font-family: inherit;
+  font-size: 21px;
+}
+
+.cert-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.cert-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 18px;
+  background: #fff;
+  border: 1px solid #e7edf1;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cert-item:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+.cert-number {
+  color: #278b85;
+  font-size: 13px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.cert-item div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cert-item strong {
+  color: var(--navy);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.cert-item div span {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .cert-strip {
+    padding: 20px;
+  }
+
+  .cert-list {
+    grid-template-columns: 1fr;
+  }
+}
