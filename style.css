@@ -135,3 +135,51 @@ h1 { font-size: clamp(42px,5.6vw,70px); max-width: 700px; margin: 0 0 25px; }
   .contact-section { padding-top: 72px; padding-bottom: 72px; }
   .site-footer { flex-wrap: wrap; padding: 20px 5vw; }
 }
+
+.cert-strip {
+  margin-top: 24px;
+  padding: 22px;
+  background: #f5f8fa;
+  border: 1px solid #e3eaf0;
+  border-radius: 14px;
+}
+
+.cert-strip > strong {
+  display: block;
+  font-size: 17px;
+  margin-bottom: 16px;
+  color: var(--navy);
+}
+
+.cert-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.cert-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 13px;
+  background: white;
+  border-radius: 9px;
+  border: 1px solid #e8edf1;
+}
+
+.cert-item strong {
+  font-size: 13px;
+  color: var(--navy);
+}
+
+.cert-item span {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .cert-list {
+    grid-template-columns: 1fr;
+  }
+}
